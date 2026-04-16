@@ -1,0 +1,54 @@
+{
+  "_comment": "Federal and common state EV/EVSE incentives reference table (2024).",
+  "federal": {
+    "commercial_ev_credit_light_duty_usd": 7500,
+    "commercial_ev_credit_heavy_duty_usd": 40000,
+    "charger_credit_pct": 0.30,
+    "charger_credit_cap_commercial_usd": 100000,
+    "bonus_depreciation_pct_2024": 0.60,
+    "bonus_depreciation_pct_2025": 0.40,
+    "section_179_limit_usd": 1160000
+  },
+  "states": {
+    "CA": {
+      "vehicle_rebate_usd": 4500,
+      "charger_rebate_usd": 1000,
+      "notes": "CARB Clean Vehicle Rebate Project (CVRP); amounts vary by income"
+    },
+    "NY": {
+      "vehicle_rebate_usd": 2000,
+      "charger_rebate_usd": 500,
+      "notes": "NY Drive Clean Rebate"
+    },
+    "CO": {
+      "vehicle_rebate_usd": 5000,
+      "charger_rebate_usd": 500,
+      "notes": "Colorado EV Tax Credit (Xcel utility rebate additional)"
+    },
+    "WA": {
+      "vehicle_rebate_usd": 0,
+      "charger_rebate_usd": 0,
+      "notes": "WA exempts EV sales from state sales tax (~8-10% savings)"
+    },
+    "TX": {
+      "vehicle_rebate_usd": 2500,
+      "charger_rebate_usd": 250,
+      "notes": "Light-Duty Motor Vehicle Purchase or Lease Incentive Program"
+    },
+    "FL": {
+      "vehicle_rebate_usd": 0,
+      "charger_rebate_usd": 0,
+      "notes": "No statewide rebate; check local utility programs"
+    },
+    "MA": {
+      "vehicle_rebate_usd": 3500,
+      "charger_rebate_usd": 1500,
+      "notes": "MOR-EV program; higher for income-qualified"
+    },
+    "NJ": {
+      "vehicle_rebate_usd": 4000,
+      "charger_rebate_usd": 500,
+      "notes": "Charge Up New Jersey"
+    }
+  }
+}

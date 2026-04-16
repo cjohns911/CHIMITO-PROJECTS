@@ -1,0 +1,120 @@
+{
+  "fleet_name": "Mixed Municipal Fleet (Sedans + SUVs + Pickups)",
+  "discount_rate": 0.06,
+  "inflation_rate": 0.03,
+  "currency": "USD",
+  "output_dir": "./output/mixed_fleet",
+  "scenarios": [
+    {
+      "scenario_id": "municipal_sedan_bev",
+      "description": "15 BEV sedans — municipal government fleet",
+      "vehicle_count": 15,
+      "analysis_years": 10,
+      "start_year": 2024,
+      "vehicle_spec": {
+        "vehicle_id": "generic_sedan_bev",
+        "display_name": "Municipal Sedan BEV",
+        "vehicle_type": "sedan",
+        "drivetrain": "bev",
+        "msrp_usd": 43000,
+        "battery_capacity_kwh": 82.0,
+        "epa_range_miles": 270,
+        "efficiency_mpkwh": 3.5,
+        "electric_fraction": 1.0,
+        "gvwr_lbs": 4500,
+        "warranty_battery_years": 8,
+        "warranty_battery_miles": 100000,
+        "warranty_powertrain_years": 5,
+        "warranty_powertrain_miles": 60000,
+        "charger_level_max": "DCFC",
+        "onboard_charger_kw": 11.5
+      },
+      "energy": {
+        "electricity_rate_per_kwh": 0.09,
+        "annual_miles": 20000,
+        "grid_carbon_gco2_per_kwh": 400
+      },
+      "tax_incentives": {
+        "federal_ev_tax_credit_usd": 7500,
+        "section_179_deduction_pct": 0.0,
+        "bonus_depreciation_pct": 0.0,
+        "corporate_tax_rate": 0.0
+      }
+    },
+    {
+      "scenario_id": "municipal_pickup_bev",
+      "description": "10 BEV pickup trucks — public works department",
+      "vehicle_count": 10,
+      "analysis_years": 10,
+      "start_year": 2024,
+      "vehicle_spec": {
+        "vehicle_id": "generic_pickup_bev",
+        "display_name": "Municipal Pickup BEV",
+        "vehicle_type": "pickup",
+        "drivetrain": "bev",
+        "msrp_usd": 65000,
+        "battery_capacity_kwh": 131.0,
+        "epa_range_miles": 300,
+        "efficiency_mpkwh": 2.5,
+        "electric_fraction": 1.0,
+        "gvwr_lbs": 8500,
+        "payload_lbs": 2000,
+        "warranty_battery_years": 8,
+        "warranty_battery_miles": 100000,
+        "warranty_powertrain_years": 5,
+        "warranty_powertrain_miles": 60000,
+        "charger_level_max": "DCFC",
+        "onboard_charger_kw": 19.2
+      },
+      "energy": {
+        "electricity_rate_per_kwh": 0.09,
+        "annual_miles": 18000,
+        "grid_carbon_gco2_per_kwh": 400
+      },
+      "tax_incentives": {
+        "federal_ev_tax_credit_usd": 7500,
+        "section_179_deduction_pct": 0.0,
+        "bonus_depreciation_pct": 0.0,
+        "corporate_tax_rate": 0.0
+      }
+    },
+    {
+      "scenario_id": "municipal_suv_bev",
+      "description": "8 BEV SUVs — executive and inspection fleet",
+      "vehicle_count": 8,
+      "analysis_years": 10,
+      "start_year": 2024,
+      "vehicle_spec": {
+        "vehicle_id": "generic_suv_bev",
+        "display_name": "Municipal SUV BEV",
+        "vehicle_type": "suv",
+        "drivetrain": "bev",
+        "msrp_usd": 58000,
+        "battery_capacity_kwh": 100.0,
+        "epa_range_miles": 300,
+        "efficiency_mpkwh": 3.0,
+        "electric_fraction": 1.0,
+        "gvwr_lbs": 6000,
+        "payload_lbs": 1500,
+        "passenger_capacity": 7,
+        "warranty_battery_years": 8,
+        "warranty_battery_miles": 100000,
+        "warranty_powertrain_years": 5,
+        "warranty_powertrain_miles": 60000,
+        "charger_level_max": "DCFC",
+        "onboard_charger_kw": 11.5
+      },
+      "energy": {
+        "electricity_rate_per_kwh": 0.09,
+        "annual_miles": 15000,
+        "grid_carbon_gco2_per_kwh": 400
+      },
+      "tax_incentives": {
+        "federal_ev_tax_credit_usd": 7500,
+        "section_179_deduction_pct": 0.0,
+        "bonus_depreciation_pct": 0.0,
+        "corporate_tax_rate": 0.0
+      }
+    }
+  ]
+}

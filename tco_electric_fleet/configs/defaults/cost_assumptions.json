@@ -1,0 +1,66 @@
+{
+  "_comment": "National-average default cost assumptions (US, 2024). Override any field in your scenario JSON.",
+  "energy": {
+    "electricity_rate_per_kwh": 0.12,
+    "demand_charge_per_kw_month": 12.0,
+    "charging_efficiency_pct": 0.88,
+    "annual_electricity_escalation_rate": 0.02,
+    "public_charging_fraction": 0.10,
+    "public_charging_cost_per_kwh": 0.35,
+    "fuel_price_per_gallon": 3.60,
+    "annual_fuel_escalation_rate": 0.03,
+    "annual_miles": 15000,
+    "grid_carbon_gco2_per_kwh": 386
+  },
+  "charging_infra": {
+    "l2_charger_count_per_vehicle": 1.0,
+    "l2_charger_unit_cost_usd": 1500,
+    "l2_installation_cost_usd": 3000,
+    "dcfc_charger_count_per_vehicle": 0.0,
+    "dcfc_charger_unit_cost_usd": 50000,
+    "dcfc_installation_cost_usd": 20000,
+    "utility_upgrade_cost_usd": 10000,
+    "charger_useful_life_years": 10,
+    "charger_annual_maintenance_pct": 0.02,
+    "network_fee_per_charger_year": 500
+  },
+  "maintenance": {
+    "ev_scheduled_cost_per_mile": 0.03,
+    "ev_unscheduled_cost_per_mile": 0.02,
+    "ice_scheduled_cost_per_mile": 0.07,
+    "ice_unscheduled_cost_per_mile": 0.04,
+    "tire_replacement_cost_usd": 800,
+    "tire_replacement_interval_miles": 50000,
+    "annual_maintenance_escalation_rate": 0.02
+  },
+  "insurance": {
+    "first_year_annual_premium_usd": 2400,
+    "annual_premium_escalation_rate": 0.03,
+    "premium_discount_fleet_pct": 0.05
+  },
+  "financing": {
+    "method": "loan",
+    "down_payment_pct": 0.20,
+    "loan_term_months": 60,
+    "annual_interest_rate": 0.065,
+    "residual_value_pct": 0.50
+  },
+  "depreciation": {
+    "method": "macrs_5",
+    "salvage_value_pct": 0.10
+  },
+  "tax_incentives": {
+    "federal_ev_tax_credit_usd": 7500,
+    "federal_charger_credit_pct": 0.30,
+    "federal_charger_credit_cap_usd": 100000,
+    "state_rebate_usd": 0,
+    "state_charger_rebate_usd": 0,
+    "utility_rebate_per_vehicle_usd": 0,
+    "section_179_deduction_pct": 1.0,
+    "section_179_annual_limit_usd": 1160000,
+    "bonus_depreciation_pct": 0.60,
+    "fuel_tax_rate_per_gallon": 0.184,
+    "carbon_credit_value_per_tonne": 0,
+    "corporate_tax_rate": 0.21
+  }
+}

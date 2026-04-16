@@ -1,0 +1,180 @@
+{
+  "fleet_name": "Last-Mile Delivery Cargo Van Fleet",
+  "discount_rate": 0.09,
+  "inflation_rate": 0.03,
+  "currency": "USD",
+  "output_dir": "./output/cargo_van_fleet",
+  "scenarios": [
+    {
+      "scenario_id": "cargo_van_bev_fleet",
+      "description": "50-vehicle BEV cargo van last-mile delivery fleet",
+      "vehicle_count": 50,
+      "analysis_years": 10,
+      "start_year": 2024,
+      "comparison_scenario_id": "cargo_van_ice_baseline",
+      "vehicle_spec": {
+        "vehicle_id": "generic_cargo_van_bev",
+        "display_name": "Electric Cargo Van",
+        "vehicle_type": "cargo_van",
+        "drivetrain": "bev",
+        "msrp_usd": 58000,
+        "battery_capacity_kwh": 90.0,
+        "epa_range_miles": 200,
+        "efficiency_mpkwh": 2.2,
+        "electric_fraction": 1.0,
+        "gvwr_lbs": 11500,
+        "payload_lbs": 4000,
+        "cargo_volume_cuft": 275,
+        "warranty_battery_years": 8,
+        "warranty_battery_miles": 100000,
+        "warranty_powertrain_years": 5,
+        "warranty_powertrain_miles": 60000,
+        "charger_level_max": "DCFC",
+        "onboard_charger_kw": 11.5
+      },
+      "acquisition": {
+        "msrp_usd": 58000,
+        "negotiated_discount_pct": 0.05,
+        "dealer_fees_usd": 500,
+        "destination_charge_usd": 1500,
+        "upfitting_usd": 2000
+      },
+      "financing": {
+        "method": "loan",
+        "down_payment_pct": 0.15,
+        "loan_term_months": 72,
+        "annual_interest_rate": 0.07
+      },
+      "energy": {
+        "electricity_rate_per_kwh": 0.10,
+        "demand_charge_per_kw_month": 10.0,
+        "charging_efficiency_pct": 0.88,
+        "annual_electricity_escalation_rate": 0.02,
+        "public_charging_fraction": 0.05,
+        "public_charging_cost_per_kwh": 0.35,
+        "fuel_price_per_gallon": 3.80,
+        "annual_fuel_escalation_rate": 0.03,
+        "annual_miles": 25000,
+        "grid_carbon_gco2_per_kwh": 386
+      },
+      "charging_infra": {
+        "l2_charger_count_per_vehicle": 1.0,
+        "l2_charger_unit_cost_usd": 2000,
+        "l2_installation_cost_usd": 2500,
+        "dcfc_charger_count_per_vehicle": 0.1,
+        "dcfc_charger_unit_cost_usd": 50000,
+        "dcfc_installation_cost_usd": 15000,
+        "utility_upgrade_cost_usd": 100000,
+        "charger_useful_life_years": 10,
+        "charger_annual_maintenance_pct": 0.02,
+        "network_fee_per_charger_year": 500
+      },
+      "maintenance": {
+        "ev_scheduled_cost_per_mile": 0.02,
+        "ev_unscheduled_cost_per_mile": 0.03,
+        "ice_scheduled_cost_per_mile": 0.08,
+        "ice_unscheduled_cost_per_mile": 0.05,
+        "tire_replacement_cost_usd": 1200,
+        "tire_replacement_interval_miles": 40000,
+        "annual_maintenance_escalation_rate": 0.025
+      },
+      "insurance": {
+        "first_year_annual_premium_usd": 3500,
+        "annual_premium_escalation_rate": 0.03,
+        "premium_discount_fleet_pct": 0.12
+      },
+      "depreciation": {
+        "method": "macrs_5",
+        "salvage_value_pct": 0.08
+      },
+      "tax_incentives": {
+        "federal_ev_tax_credit_usd": 7500,
+        "federal_charger_credit_pct": 0.30,
+        "federal_charger_credit_cap_usd": 100000,
+        "state_rebate_usd": 0,
+        "state_charger_rebate_usd": 0,
+        "utility_rebate_per_vehicle_usd": 1000,
+        "section_179_deduction_pct": 1.0,
+        "section_179_annual_limit_usd": 1160000,
+        "bonus_depreciation_pct": 0.60,
+        "carbon_credit_value_per_tonne": 15,
+        "corporate_tax_rate": 0.21
+      }
+    },
+    {
+      "scenario_id": "cargo_van_ice_baseline",
+      "description": "50-vehicle diesel cargo van last-mile delivery fleet (baseline)",
+      "vehicle_count": 50,
+      "analysis_years": 10,
+      "start_year": 2024,
+      "vehicle_spec": {
+        "vehicle_id": "generic_cargo_van_ice_diesel",
+        "display_name": "Diesel Cargo Van",
+        "vehicle_type": "cargo_van",
+        "drivetrain": "ice_diesel",
+        "msrp_usd": 42000,
+        "efficiency_mpg": 16.0,
+        "electric_fraction": 0.0,
+        "gvwr_lbs": 11500,
+        "payload_lbs": 4000,
+        "cargo_volume_cuft": 275,
+        "warranty_powertrain_years": 3,
+        "warranty_powertrain_miles": 36000
+      },
+      "acquisition": {
+        "msrp_usd": 42000,
+        "negotiated_discount_pct": 0.05,
+        "dealer_fees_usd": 500,
+        "destination_charge_usd": 1500,
+        "upfitting_usd": 2000
+      },
+      "financing": {
+        "method": "loan",
+        "down_payment_pct": 0.15,
+        "loan_term_months": 72,
+        "annual_interest_rate": 0.07
+      },
+      "energy": {
+        "fuel_price_per_gallon": 3.80,
+        "annual_fuel_escalation_rate": 0.03,
+        "annual_miles": 25000,
+        "grid_carbon_gco2_per_kwh": 386
+      },
+      "charging_infra": {
+        "l2_charger_count_per_vehicle": 0.0,
+        "dcfc_charger_count_per_vehicle": 0.0,
+        "utility_upgrade_cost_usd": 0
+      },
+      "maintenance": {
+        "ev_scheduled_cost_per_mile": 0.02,
+        "ev_unscheduled_cost_per_mile": 0.03,
+        "ice_scheduled_cost_per_mile": 0.08,
+        "ice_unscheduled_cost_per_mile": 0.05,
+        "tire_replacement_cost_usd": 1200,
+        "tire_replacement_interval_miles": 40000,
+        "annual_maintenance_escalation_rate": 0.025
+      },
+      "insurance": {
+        "first_year_annual_premium_usd": 3200,
+        "annual_premium_escalation_rate": 0.03,
+        "premium_discount_fleet_pct": 0.12
+      },
+      "depreciation": {
+        "method": "macrs_5",
+        "salvage_value_pct": 0.06
+      },
+      "tax_incentives": {
+        "federal_ev_tax_credit_usd": 0,
+        "federal_charger_credit_pct": 0,
+        "state_rebate_usd": 0,
+        "state_charger_rebate_usd": 0,
+        "utility_rebate_per_vehicle_usd": 0,
+        "section_179_deduction_pct": 1.0,
+        "section_179_annual_limit_usd": 1160000,
+        "bonus_depreciation_pct": 0.60,
+        "carbon_credit_value_per_tonne": 0,
+        "corporate_tax_rate": 0.21
+      }
+    }
+  ]
+}
